@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+coverage
+*.log
+
+job-desc.txt
+assesment.txt
